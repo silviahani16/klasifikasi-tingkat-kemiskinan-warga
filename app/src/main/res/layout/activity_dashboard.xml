@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="32dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center_horizontal"
+    android:background="#FFF8E7"> <!-- krem lembut -->
+
+    <!-- Judul Dashboard -->
+    <TextView
+        android:id="@+id/tvDashboardTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Dashboard"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="#6B4226"
+        android:layout_marginBottom="40dp"/>
+
+    <!-- Tombol Input Data -->
+    <Button
+        android:id="@+id/btnInputData"
+        android:text="📋  Input Data Warga"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="70dp"
+        android:textSize="18sp"
+        android:backgroundTint="#A0522D"
+        android:textColor="#FFF5E1"
+        android:textStyle="bold"
+        android:textAllCaps="false"
+        android:elevation="6dp"
+        android:layout_marginBottom="24dp"/>
+
+    <!-- Tombol Lihat Hasil -->
+    <Button
+        android:id="@+id/btnLihatHasil"
+        android:text="📊  Lihat Hasil Klasifikasi"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="70dp"
+        android:textSize="18sp"
+        android:backgroundTint="#8FBC8F"
+        android:textColor="#FFF5E1"
+        android:textStyle="bold"
+        android:textAllCaps="false"
+        android:elevation="6dp"/>
+
+    <!-- Footer -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Aplikasi Klasifikasi Tingkat Kemiskinan Warga\nBerbasis K-Means"
+        android:textAlignment="center"
+        android:textSize="14sp"
+        android:textColor="#6B4226"
+        android:layout_marginTop="40dp"
+        android:gravity="center"/>
+</LinearLayout>

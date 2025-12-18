@@ -1,0 +1,87 @@
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF8E7"> <!-- krem lembut -->
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal">
+
+        <!-- Nama Warga -->
+        <EditText
+            android:id="@+id/etNama"
+            android:hint="Nama Warga"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:padding="16dp"
+            android:backgroundTint="#C4A484"
+            android:textColor="#000000"
+            android:textColorHint="#7B7B7B"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/rounded_edittext"/>
+
+        <!-- Pendapatan Bulanan -->
+        <EditText
+            android:id="@+id/etPendapatan"
+            android:hint="Pendapatan Bulanan"
+            android:inputType="numberDecimal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:padding="16dp"
+            android:backgroundTint="#C4A484"
+            android:textColor="#000000"
+            android:textColorHint="#7B7B7B"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/rounded_edittext"/>
+
+        <!-- Pengeluaran Bulanan -->
+        <EditText
+            android:id="@+id/etPengeluaran"
+            android:hint="Pengeluaran Bulanan"
+            android:inputType="numberDecimal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:padding="16dp"
+            android:backgroundTint="#C4A484"
+            android:textColor="#000000"
+            android:textColorHint="#7B7B7B"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/rounded_edittext"/>
+
+        <!-- Jumlah Aset -->
+        <EditText
+            android:id="@+id/etAset"
+            android:hint="Jumlah Aset"
+            android:inputType="number"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:padding="16dp"
+            android:backgroundTint="#C4A484"
+            android:textColor="#000000"
+            android:textColorHint="#7B7B7B"
+            android:layout_marginBottom="24dp"
+            android:background="@drawable/rounded_edittext"/>
+
+        <!-- Tombol Simpan -->
+        <Button
+            android:id="@+id/btnSimpan"
+            android:text="Simpan &amp; Klasifikasi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:padding="16dp"
+            android:backgroundTint="#A0522D"
+            android:textColor="#FFF5E1"
+            android:textAllCaps="false"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/rounded_button"/>
+    </LinearLayout>
+</ScrollView>

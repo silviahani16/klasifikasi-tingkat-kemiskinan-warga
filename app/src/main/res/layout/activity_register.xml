@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF8E7">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="32dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal">
+
+        <!-- Judul -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Daftar Akun"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:textColor="#6B4226"
+            android:layout_marginBottom="32dp"/>
+
+        <!-- Input Username -->
+        <EditText
+            android:id="@+id/etUsername"
+            android:hint="Masukkan Username"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="60dp"
+            android:textSize="18sp"
+            android:padding="14dp"
+            android:backgroundTint="#A0522D"
+            android:textColor="#000000"
+            android:textColorHint="#7B7B7B"
+            android:elevation="4dp"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Input Password -->
+        <EditText
+            android:id="@+id/etPassword"
+            android:hint="Masukkan Password"
+            android:inputType="textPassword"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="60dp"
+            android:textSize="18sp"
+            android:padding="14dp"
+            android:backgroundTint="#A0522D"
+            android:textColor="#000000"
+            android:textColorHint="#7B7B7B"
+            android:elevation="4dp"
+            android:layout_marginBottom="32dp"/>
+
+        <!-- Tombol Register -->
+        <Button
+            android:id="@+id/btnRegister"
+            android:text="Daftar Sekarang"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="60dp"
+            android:textSize="18sp"
+            android:padding="14dp"
+            android:backgroundTint="#A0522D"
+            android:textColor="#FFF5E1"
+            android:textStyle="bold"
+            android:textAllCaps="false"
+            android:elevation="6dp"
+            android:layout_marginBottom="20dp"
+            android:layout_gravity="center"/>
+
+        <!-- Info tambahan -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Sudah punya akun? Silakan login"
+            android:textSize="16sp"
+            android:textColor="#6B4226"
+            android:layout_marginTop="8dp"/>
+    </LinearLayout>
+</ScrollView>
